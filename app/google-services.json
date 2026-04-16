@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512541606468",
+    "project_id": "practica8-6c5c9",
+    "storage_bucket": "practica8-6c5c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512541606468:android:af8bb6ebe12f39fe08b211",
+        "android_client_info": {
+          "package_name": "mx.edu.itson.practica8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVUvbuwQvxZretNQE59n_n_ZgwMHMbo-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
